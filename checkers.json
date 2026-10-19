@@ -32,7 +32,7 @@
       "name": "tsc-ts",
       "description": "A TypeScript port of tsgo 7.0.2, compiled to a native executable with scriptc (Vercel Labs)",
       "package": "tsc-ts",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "binary": {
         "darwin-arm64": "@tsc-ts/darwin-arm64/lib/tsc-ts",
         "darwin-x64": "@tsc-ts/darwin-x64/lib/tsc-ts",
@@ -81,7 +81,7 @@
       "name": "tsrs",
       "description": "A Rust port of the TypeScript 7 compiler (oxc-project)",
       "package": "tsrs",
-      "version": "0.16.0-ts7.1.0-dev.20260929",
+      "version": "0.18.0-ts7.1.0-dev.20260929",
       "binary": {
         "darwin-arm64": "@tsrs/darwin-arm64/tsrs",
         "linux-arm64": "@tsrs/linux-arm64-gnu/tsrs",
@@ -126,7 +126,7 @@
     },
     {
       "name": "tsgo-7.1-dev",
-      "description": "Upstream tsgo 7.1-dev, the npm build of the TypeScript commit tsrs 0.16.0 ports (b85298b6a81f; this build's gitHead 9adc871ff47f is one CI-only commit later)",
+      "description": "Upstream tsgo 7.1-dev, the npm build of the TypeScript commit tsrs 0.18.0 ports (b85298b6a81f; this build's gitHead 9adc871ff47f is one CI-only commit later)",
       "package": "typescript",
       "version": "7.1.0-dev.20260930.4",
       "binary": {
