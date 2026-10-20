@@ -1,0 +1,2 @@
+✓ No type errors in 2,272 files [1215.41ms]
+  7783 files loaded in 221.5ms, 2272 checked in 993.9ms, 150 KB of stack at the most

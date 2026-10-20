@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 366" width="920" height="366" role="img" aria-labelledby="t d">
+<title id="t">VS Code, single-threaded: wall time of one full type check</title>
+<desc id="d">10,645 project files · tsgo creates 3.3 M types and 4.2 M instantiations. Each checker with its documented single-thread flag. Fresh process, no incremental cache · real time · Apple M5, macOS 26.5.1 (25F80) · median of 7 runs. tsgo: wall time 21.90 s, vs tsgo 1.0×, CPU time 29.4 s, peak memory 7.2 GiB; tsc-ts: wall time 17.67 s, vs tsgo 1.2×, CPU time 16.5 s, peak memory 6.0 GiB; bun: wall time 12.13 s, vs tsgo 1.8×, CPU time 12.1 s, peak memory 1.8 GiB; tsc-rs: wall time 10.10 s, vs tsgo 2.2×, CPU time 9.9 s, peak memory 5.5 GiB; tsrs: wall time 6.55 s, vs tsgo 3.3×, CPU time 6.7 s, peak memory 1.9 GiB.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#1f2328}
+.bg{fill:#ffffff;stroke:#d1d9e0}.track{fill:#eff2f5}
+.title{font-size:16px;font-weight:600}.sub,.foot{font-size:12px;fill:#59636e}
+.value{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+.bar{transform-box:fill-box;transform-origin:left center}.bar,.value{animation-duration:24.40s;animation-timing-function:linear;animation-iteration-count:infinite}
+@keyframes b0{0%{transform:scaleX(0)}89.75%,100%{transform:scaleX(1.0000)}}
+@keyframes v0{0%,89.74%{opacity:0}89.75%,100%{opacity:1}}
+.l0 .bar{animation-name:b0}.l0 .value{animation-name:v0}
+@keyframes b1{0%{transform:scaleX(0)}72.42%,100%{transform:scaleX(0.8068)}}
+@keyframes v1{0%,72.41%{opacity:0}72.42%,100%{opacity:1}}
+.l1 .bar{animation-name:b1}.l1 .value{animation-name:v1}
+@keyframes b2{0%{transform:scaleX(0)}49.71%,100%{transform:scaleX(0.5539)}}
+@keyframes v2{0%,49.70%{opacity:0}49.71%,100%{opacity:1}}
+.l2 .bar{animation-name:b2}.l2 .value{animation-name:v2}
+@keyframes b3{0%{transform:scaleX(0)}41.39%,100%{transform:scaleX(0.4612)}}
+@keyframes v3{0%,41.38%{opacity:0}41.39%,100%{opacity:1}}
+.l3 .bar{animation-name:b3}.l3 .value{animation-name:v3}
+@keyframes b4{0%{transform:scaleX(0)}26.84%,100%{transform:scaleX(0.2991)}}
+@keyframes v4{0%,26.83%{opacity:0}26.84%,100%{opacity:1}}
+.l4 .bar{animation-name:b4}.l4 .value{animation-name:v4}
+@media (prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#3d444d}.track{fill:#21262d}text{fill:#e6edf3}.sub,.foot{fill:#9198a1}}
+@media (prefers-reduced-motion:reduce){.bar,.value{animation:none}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="919" height="365" rx="6"/>
+<text class="title" x="16" y="28">VS Code, single-threaded</text>
+<text class="sub" x="16" y="48">10,645 project files · tsgo creates 3.3 M types and 4.2 M instantiations</text>
+<text class="sub" x="16" y="66">Each checker with its documented single-thread flag</text>
+<text class="sub" x="16" y="84">Fresh process, no incremental cache · real time · Apple M5, macOS 26.5.1 (25F80) · median of 7 runs</text>
+<text class="sub" x="591" y="108" text-anchor="end">wall time</text>
+<text class="sub" x="695" y="108" text-anchor="end">vs tsgo</text>
+<text class="sub" x="800" y="108" text-anchor="end">CPU time</text>
+<text class="sub" x="904" y="108" text-anchor="end">peak memory</text>
+<g class="l0">
+<text class="name" x="16" y="139">tsgo</text>
+<rect class="track" x="90" y="127" width="380" height="16" rx="4"/>
+<rect class="bar" x="90" y="127" width="380" height="16" rx="4" fill="#8a8f98" style="transform:scaleX(1.0000)"/>
+<text class="value" x="591" y="139" text-anchor="end">21.90 s</text>
+<text class="value" x="695" y="139" text-anchor="end">1.0×</text>
+<text class="value" x="800" y="139" text-anchor="end">29.4 s</text>
+<text class="value" x="904" y="139" text-anchor="end">7.2 GiB</text>
+</g>
+<g class="l1">
+<text class="name" x="16" y="169">tsc-ts</text>
+<rect class="track" x="90" y="157" width="380" height="16" rx="4"/>
+<rect class="bar" x="90" y="157" width="380" height="16" rx="4" fill="#3178c6" style="transform:scaleX(0.8068)"/>
+<text class="value" x="591" y="169" text-anchor="end">17.67 s</text>
+<text class="value" x="695" y="169" text-anchor="end">1.2×</text>
+<text class="value" x="800" y="169" text-anchor="end">16.5 s</text>
+<text class="value" x="904" y="169" text-anchor="end">6.0 GiB</text>
+</g>
+<g class="l2">
+<text class="name" x="16" y="199">bun</text>
+<rect class="track" x="90" y="187" width="380" height="16" rx="4"/>
+<rect class="bar" x="90" y="187" width="380" height="16" rx="4" fill="#c94fb6" style="transform:scaleX(0.5539)"/>
+<text class="value" x="591" y="199" text-anchor="end">12.13 s</text>
+<text class="value" x="695" y="199" text-anchor="end">1.8×</text>
+<text class="value" x="800" y="199" text-anchor="end">12.1 s</text>
+<text class="value" x="904" y="199" text-anchor="end">1.8 GiB</text>
+</g>
+<g class="l3">
+<text class="name" x="16" y="229">tsc-rs</text>
+<rect class="track" x="90" y="217" width="380" height="16" rx="4"/>
+<rect class="bar" x="90" y="217" width="380" height="16" rx="4" fill="#e8743b" style="transform:scaleX(0.4612)"/>
+<text class="value" x="591" y="229" text-anchor="end">10.10 s</text>
+<text class="value" x="695" y="229" text-anchor="end">2.2×</text>
+<text class="value" x="800" y="229" text-anchor="end">9.9 s</text>
+<text class="value" x="904" y="229" text-anchor="end">5.5 GiB</text>
+</g>
+<g class="l4">
+<text class="name" x="16" y="259">tsrs</text>
+<rect class="track" x="90" y="247" width="380" height="16" rx="4"/>
+<rect class="bar" x="90" y="247" width="380" height="16" rx="4" fill="#19a979" style="transform:scaleX(0.2991)"/>
+<text class="value" x="591" y="259" text-anchor="end">6.55 s</text>
+<text class="value" x="695" y="259" text-anchor="end">3.3×</text>
+<text class="value" x="800" y="259" text-anchor="end">6.7 s</text>
+<text class="value" x="904" y="259" text-anchor="end">1.9 GiB</text>
+</g>
+<text class="foot" x="16" y="296">Same diagnostics as tsgo, clean and with planted errors: tsc-ts, bun.</text>
+<text class="foot" x="16" y="314">Different: tsc-rs +10 / −0 (matches its upstream build) · tsrs +10 / −0 (matches its upstream build).</text>
+<text class="foot" x="16" y="332">Medians. "vs tsgo": tsgo's wall time divided by the checker's. CPU time: user + system, across all threads. Peak memory: maximum resident set size.</text>
+<text class="foot" x="16" y="350">+n / −m: diagnostics only in the checker / only in tsgo.</text>
+</svg>
