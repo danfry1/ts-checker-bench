@@ -90,7 +90,7 @@ Checkers that port a different TypeScript build, compared byte for byte with tha
 
 Full report, with every thread setting, the cold check, file lists and every diagnostic difference verbatim: [`results/2026-10-19-apple-m5-darwin/report.md`](results/2026-10-19-apple-m5-darwin/report.md).
 
-Other runs on darwin-arm64, to compare: [`2026-10-18-apple-m5-darwin`](results/2026-10-18-apple-m5-darwin/report.md). Seconds can move between sessions on the same machine, so compare ratios rather than seconds.
+Other runs on darwin-arm64, to compare: [`2026-10-20-apple-m5-darwin`](results/2026-10-20-apple-m5-darwin/report.md), [`2026-10-18-apple-m5-darwin`](results/2026-10-18-apple-m5-darwin/report.md). Seconds can move between sessions on the same machine, so compare ratios rather than seconds.
 <!-- results:end -->
 
 How to read these:
